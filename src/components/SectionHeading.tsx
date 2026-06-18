@@ -16,9 +16,9 @@ export function SectionHeading({ eyebrow, title, description, align = 'left' }: 
       viewport={{ once: true, margin: '-80px' }}
       transition={{ duration: 0.55, ease: 'easeOut' }}
     >
-      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.24em] text-cyan-300 sm:mb-4 sm:text-sm sm:tracking-[0.28em]">{eyebrow}</p>
-      <h2 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl lg:text-5xl">{title}</h2>
-      {description ? <p className="mt-4 text-sm leading-7 text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">{description}</p> : null}
+      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.24em] text-cyan-700 dark:text-cyan-300 sm:mb-4 sm:text-sm sm:tracking-[0.28em]">{eyebrow}</p>
+      <h2 className="text-2xl font-semibold tracking-tight text-slate-950 dark:text-white sm:text-3xl lg:text-5xl">{title}</h2>
+      {description ? <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">{description}</p> : null}
     </motion.div>
   )
 }

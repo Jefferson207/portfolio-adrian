@@ -22,6 +22,12 @@ import type { LucideIcon } from 'lucide-react'
 
 export type IconType = LucideIcon
 
+export const professionalExperienceStartYear = 2022
+export const professionalExperienceYears = Math.max(
+  new Date().getFullYear() - professionalExperienceStartYear,
+  0,
+)
+
 export const profile = {
   name: 'Jefferson Adrian Perales Chavez',
   role: 'Full Stack Developer',
@@ -45,7 +51,7 @@ export const navItems = [
 ]
 
 export const heroStats = [
-  { value: '4+', label: 'años de experiencia' },
+  { value: `${professionalExperienceYears}+`, label: 'años de experiencia' },
   { value: '4', label: 'empresas' },
   { value: '20+', label: 'proyectos' },
   { value: 'AWS & IA', label: 'cloud e innovación' },
@@ -167,7 +173,7 @@ export const experiences = [
 
 export const projects = [
   {
-    name: 'DriUrban',
+    name: 'Sistema Inmobiliaria',
     description:
       'Sistema de gestión inmobiliaria para administración de terrenos, clientes, ventas y seguimiento comercial.',
     technologies: ['React', 'Node.js', 'PostgreSQL'],
