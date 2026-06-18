@@ -1,0 +1,36 @@
+Jefferson Adrian Perales Chavez
+Desarrollador Full Stack - Lima, Perú
+
+Contacto:
+Correo: japch2019@gmail.com
+Teléfono / WhatsApp: +51 963515908
+LinkedIn: https://www.linkedin.com/in/adrian-perales-/
+GitHub: https://github.com/japch2019
+
+Perfil:
+Desarrollador Full Stack con más de 4 años de experiencia en banca, seguros, telecomunicaciones y retail. Especializado en Java, Spring Boot, JavaScript, TypeScript, Python, React, Node.js, AWS e integración de soluciones basadas en Inteligencia Artificial Generativa.
+
+Stack principal:
+Java, Spring Boot, JavaScript, TypeScript, Python, React, Node.js, NestJS, FastAPI, AWS, Docker, Kubernetes, PostgreSQL, Oracle, SQL Server, DynamoDB.
+
+Experiencia:
+VALTX - Programador Backend
+Proyecto: Core Bancario
+Tecnologías: Java 21, Spring Boot, JPA/Hibernate, SQL Server, JUnit, Gradle, Docker, Jenkins, Argo CD.
+
+INDRA - Systems Engineer
+Proyecto: Arquitectura Serverless Banca y Seguros
+Tecnologías: Java, Node.js, TypeScript, React, AWS Lambda, Step Functions, DynamoDB, SQS, SNS, API Gateway, CloudWatch.
+
+AVATAR - Programador I
+Proyecto: CRM Ecommerce
+Tecnologías: Java, Spring Boot, React, Node.js, NestJS, TypeScript, AWS Lambda, DynamoDB, SQS, SNS, EventBridge, Kubernetes.
+
+CANVIA - Analista Programador
+Proyecto: Sistema Web Empresarial
+Tecnologías: Java 11, Spring Boot, React, Oracle, Docker, Kubernetes, Azure DevOps, Bamboo.
+
+Educación y certificaciones:
+Ingeniería de Sistemas - Universidad Señor de Sipán
+Maestría en Dirección de TI - Universidad Nacional de Trujillo
+Scrum.org PSM I
